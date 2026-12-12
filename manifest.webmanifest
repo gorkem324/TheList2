@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "The List: Cocktail Bar Guide",
+  "short_name": "The List",
+  "description": "Our own guide to the best cocktail bars in Poland and beyond, with a map and a drink to order at each one.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#1f5aa6",
+  "lang": "en",
+  "categories": ["food", "travel", "lifestyle"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
