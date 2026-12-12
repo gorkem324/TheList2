@@ -609,7 +609,7 @@ window.BARS=[
 "city": "Katowice",
 "created": 1797030500003,
 "crew": "Maciej Knapik, a well-known award-winning bartender, recently joined the team, and Dawid Stoch is excellent too.",
-"dry": "Pop Art: gin, an Italian bitter aperitif and rum. It's built like a Negroni, just softer, with strawberries-and-cream notes. If you want it drier, ask Maciej or Dawid for a stirred house drink.",
+"dry": "Go for the art-inspired menu, and above all the David di Michelangelo, our favourite on it.\nIf you want something softer afterwards, the Pop Art is gin, an Italian bitter aperitif and rum. It's built like a Negroni, with strawberries-and-cream notes.",
 "hours": "Listed as Wed and Thu 18:00 to 00:00, Fri and Sat to 02:00, Sun to 23:00, closed Mon and Tue. Check before going.",
 "id": "the-art",
 "intro": "The bar we'd pick first in Katowice, with some of the most talented bartenders we've met. In 2026 it won the Campari One To Watch Award at Europe's 50 Best Bars.",
@@ -625,7 +625,17 @@ window.BARS=[
 "open bar"
 ],
 "tip": "If Maciej or Dawid are working, ask what they'd drink tonight.",
-"vibe": "Art on every wall and an open bar in the middle of the room, so you can watch each drink being made."
+"vibe": "Art on every wall and an open bar in the middle of the room, so you can watch each drink being made.",
+"photos": [
+{
+"id": "the-art-bar",
+"src": "images/the-art-bar.jpg"
+},
+{
+"id": "the-art-restroom",
+"src": "images/the-art-restroom.jpg"
+}
+]
 },
 {
 "address": "Wierzbowa 11",
