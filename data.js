@@ -133,7 +133,7 @@ window.BARS=[
 "lng": 21.0121,
 "menu": "Seven bestsellers and two signature serves. The house thing is sorrel: a homemade sorrel lemonade in one of the bestsellers, and sorrel shots that come up again and again in reviews.\nThe food runs from oysters and antipasti to tartares and small brioche sandwiches.",
 "name": "Buns & Bottles",
-"rank": 20,
+"rank": 21,
 "stars": 2,
 "tags": [
 "signature cocktails",
@@ -156,7 +156,7 @@ window.BARS=[
 "lng": 28.8405,
 "menu": "Drinks are made to order, often with Moldovan flavours in them. People who've been say not every drink lands, but most do, and it's fun either way.\nThe peanut cocktail gets a lot of love.",
 "name": "Covor Speakeasy",
-"rank": 25,
+"rank": 26,
 "stars": 2,
 "tags": [
 "first speakeasy in Moldova",
@@ -178,7 +178,7 @@ window.BARS=[
 "lat": 54.3508,
 "lng": 18.6528,
 "name": "Craft Cocktails Szeroka",
-"rank": 21,
+"rank": 22,
 "stars": 2,
 "tags": [
 "temporarily closed",
@@ -296,7 +296,7 @@ window.BARS=[
 "lng": 18.656,
 "menu": "Classics with a Great Gatsby theme and a big whisky list.",
 "name": "Gatsby Gdańsk",
-"rank": 30,
+"rank": 31,
 "stars": 1,
 "tags": [
 "Art Deco",
@@ -343,7 +343,7 @@ window.BARS=[
 "lng": 17.029,
 "menu": "No printed menu. Every drink is made to order.",
 "name": "Cocktail Bar by Incognito",
-"rank": 23,
+"rank": 24,
 "stars": 2,
 "tags": [
 "hidden bar",
@@ -387,7 +387,7 @@ window.BARS=[
 "lng": 6.1592,
 "menu": "Gin is the star. The Gin Tonic list is built around a flavour wheel, with three price tiers depending on how rare the gin is. There's also a short list of house cocktails at 17 CHF, each named after a person, and a \"Création\" option where you let the bartenders surprise you.\nOur menu photo is the winter 2023 to 2024 card, so the cocktails may have changed.",
 "name": "Les Frangins Eaux-Vives",
-"rank": 26,
+"rank": 27,
 "stars": 2,
 "tags": [
 "gin bar",
@@ -409,7 +409,7 @@ window.BARS=[
 "lng": 17.027,
 "menu": "Everything is made to order, without a printed list.",
 "name": "Coctail Bar Max & Dom Whisky",
-"rank": 22,
+"rank": 23,
 "stars": 2,
 "tags": [
 "whisky",
@@ -457,7 +457,7 @@ window.BARS=[
 "lng": 21.001,
 "menu": "Signatures at around 68 to 69 PLN, each listed with its ABV and a strength rating. Expect hotel bar prices, but you're paying for the view.",
 "name": "Panorama Sky Bar",
-"rank": 31,
+"rank": 32,
 "stars": 1,
 "tags": [
 "rooftop",
@@ -479,7 +479,7 @@ window.BARS=[
 "lng": 17.036,
 "menu": "Seasonal menus and their own recipes. They'll make you something off menu too.",
 "name": "Rusty Rat",
-"rank": 24,
+"rank": 25,
 "stars": 2,
 "tags": [
 "seasonal menu",
@@ -501,7 +501,7 @@ window.BARS=[
 "lng": 19.9465,
 "menu": "Signature drinks with Middle Eastern accents like sumac, mace and pomegranate. Roykhik is mezcal, Cointreau, mango, habanero and sumac: spicy, smoky and sour. Masqat brings Luxardo Aperitivo, hibiscus and prosecco, and Kareem is a dessert drink of raisin-infused rum, cream, almond and chocolate.",
 "name": "Sababa",
-"rank": 18,
+"rank": 19,
 "stars": 2,
 "tags": [
 "hidden bar",
@@ -570,7 +570,7 @@ window.BARS=[
 "lng": 17.0365,
 "menu": "A short, easy list: spritzes, a few classics like a Paloma and a G&T, five house cocktails at 32 PLN and one litre pitchers for groups. Plenty of craft beer too.",
 "name": "Szklarnia",
-"rank": 28,
+"rank": 29,
 "stars": 1,
 "tags": [
 "glass roof",
@@ -639,7 +639,7 @@ window.BARS=[
 "lng": 21.01,
 "menu": "They're into the history of bartending, from old classics to their own creations. Recent signatures have included Spicy Tommy (Patrón, lime, pineapple, habanero), El Mariachi Punch (Patrón, rhubarb, grapefruit, jalapeño, prosecco) and Pour Some Teeling On Me (Irish whiskey, strawberry, apricot, lemon, sparkling gunpowder cold brew).",
 "name": "The Roots Cocktail Bar & More",
-"rank": 19,
+"rank": 20,
 "stars": 2,
 "tags": [
 "history of cocktails",
@@ -687,7 +687,7 @@ window.BARS=[
 "lng": 19.9437,
 "menu": "Creative cocktails, and some bar food too if you're hungry.",
 "name": "William Rabbit & Co",
-"rank": 27,
+"rank": 28,
 "stars": 1.5,
 "tags": [
 "special atmosphere",
@@ -709,11 +709,40 @@ window.BARS=[
 "lng": 19.0175,
 "menu": "Twelve numbered signatures and a long list of classics. The signatures are named by number only, with the ingredients and a short taste guide for each.",
 "name": "Żółte Drzwi",
-"rank": 29,
+"rank": 30,
 "stars": 1,
 "tags": [
 "Silesia",
 "cocktail bar"
 ]
+},
+{
+"id": "toy-store",
+"name": "Toy Store",
+"city": "Katowice",
+"area": "Śródmieście",
+"address": "Wojewódzka 21",
+"lat": 50.2556,
+"lng": 19.0215,
+"rank": 18,
+"stars": 2,
+"tags": [
+"special recommendation",
+"speakeasy",
+"design",
+"hidden entrance"
+],
+"intro": "Our special recommendation, for the design and the speakeasy idea. You walk into what looks like a toy shop, and a shelf opens into the bar.",
+"vibe": "Gold mosaic walls, arched shelves full of bottles, and toys tucked in between them. Playful to look at, but the drinks are taken seriously.",
+"menu": "Every drink gets its own illustrated page, with a short guide to its character and main flavours.",
+"dry": "Zamek z piasku (Sandcastle, 41 PLN): 1800 Tequila Reposado and Botucal Mantuano rum with pineapple, coffee and seaweed. Salty and floral, like a drink by the sea.",
+"tip": "Look for the toy shop. The way in is through the shelf.",
+"photos": [
+{
+"id": "toy-store",
+"src": "images/toy-store.jpg"
+}
+],
+"created": 1797118000000
 }
 ];

@@ -242,6 +242,7 @@ let B=bnd(PL);
 const P=(la,ln)=>[(ln-B.w)/(B.e-B.w)*W,(B.n-la)/(B.n-B.s)*H];
 const line=pts=>pts.map((p,i)=>(i?'L':'M')+P(...p).map(v=>v.toFixed(1)).join(' ')).join(' ');
 const cityOf=b=>b.city||'Kraków';
+const imgSrc=p=>p.src?encodeURI(p.src):'/_blob/'+encodeURIComponent(p.id);
 const pics=b=>(Array.isArray(b.photos)?b.photos:[]).filter(p=>p&&typeof p.id==='string');
 const starsOf=b=>{if(b.stars!==undefined&&b.stars!==''&&isFinite(+b.stars))return +b.stars;if(!POLAND.includes(cityOf(b)))return 3.5;const r=+b.rank;if(!r)return 0;return r<=3?4:r<=10?3:2};
 const starRow=(n,sz=18)=>{let h='';for(let i=1;i<=Math.ceil(n);i++){const half=n<i;h+=`<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" aria-hidden="true"><use href="#st" fill="${half?'url(#half)':'currentColor'}"/></svg>`}return `<span class="stars" role="img" aria-label="${n} stars">${h}</span>`};
@@ -260,7 +261,7 @@ const distOf=n=>n>=4?DIST[0][1]:n>=3?DIST[1][1]:n>=2?DIST[2][1]:n>0?DIST[3][1]:'
 const tier=n=>n>=4?4:n>=3?3:n>=2?2:n>0?1:0;
 const icon=(id,s=22)=>`<svg width="${s}" height="${s}" aria-hidden="true"><use href="#${id}"/></svg>`;
 const initial=b=>esc((b.name||'?').replace(/^(the|bar|cocktail bar by)\s+/i,'').charAt(0).toUpperCase());
-const tile=(b,cls='tile')=>{const ph=pics(b)[0];return `<div class="${cls}">${ph?`<img src="/_blob/${encodeURIComponent(ph.id)}" alt="" loading="lazy">`:`<b>${initial(b)}</b>`}${b.rank?`<i>#${esc(b.rank)}</i>`:''}</div>`};
+const tile=(b,cls='tile')=>{const ph=pics(b)[0];return `<div class="${cls}">${ph?`<img src="${imgSrc(ph)}" alt="" loading="lazy">`:`<b>${initial(b)}</b>`}${b.rank?`<i>#${esc(b.rank)}</i>`:''}</div>`};
 const gmap=b=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(b.name+' '+(b.address||'')+' '+cityOf(b));
 
 const NS='vector-effect="non-scaling-stroke"';
@@ -391,7 +392,7 @@ function showBar(id,keep){
   const scroll=sheet.scrollTop;
   show(`<div class="shead"><button class="ib" type="button" data-act="close" aria-label="Back">‹</button><span class="sp">${esc(b.name)}</span><button type="button" class="ib" data-fav="${esc(b.id)}" aria-pressed="${fav.has(b.id)}" aria-label="Favourite">${icon(fav.has(b.id)?'i-heartf':'i-heart')}</button></div>
   <div class="sbody">
-  ${ph.length?`<div class="gal">${ph.map(p=>`<figure><img src="/_blob/${encodeURIComponent(p.id)}" alt="Team photo of ${esc(b.name)}" loading="lazy">${(owner||(me&&p.by===me))?`<button class="pbtn" type="button" data-act="delph" data-pid="${esc(p.id)}">Remove</button>`:''}</figure>`).join('')}</div>`:`<div class="cover"><b>${initial(b)}</b></div>`}
+  ${ph.length?`<div class="gal">${ph.map(p=>`<figure><img src="${imgSrc(p)}" alt="Team photo of ${esc(b.name)}" loading="lazy">${(owner||(me&&p.by===me))?`<button class="pbtn" type="button" data-act="delph" data-pid="${esc(p.id)}">Remove</button>`:''}</figure>`).join('')}</div>`:`<div class="cover"><b>${initial(b)}</b></div>`}
   <div class="sdist">${st?starRow(st,18):''} ${esc(distOf(st))}</div>
   <h2>${esc(b.name)}</h2>
   <div class="sloc">${b.rank?`Our #${esc(b.rank)} · `:''}${esc(cityOf(b))}${b.area?' · '+esc(b.area):''}</div>
