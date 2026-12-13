@@ -156,7 +156,7 @@ window.BARS=[
 "lng": 28.8405,
 "menu": "Drinks are made to order, often with Moldovan flavours in them. People who've been say not every drink lands, but most do, and it's fun either way.\nThe peanut cocktail gets a lot of love.",
 "name": "Covor Speakeasy",
-"rank": 26,
+"rank": 24,
 "stars": 2,
 "tags": [
 "first speakeasy in Moldova",
@@ -297,7 +297,7 @@ window.BARS=[
 "lng": 18.656,
 "menu": "Classics with a Great Gatsby theme and a big whisky list.",
 "name": "Gatsby Gdańsk",
-"rank": 31,
+"rank": 30,
 "stars": 1,
 "tags": [
 "Art Deco",
@@ -330,29 +330,6 @@ window.BARS=[
 ],
 "tip": "Ask questions. Hearing the stories is half the experience.",
 "vibe": "Small, calm and minimal, with a Japanese sensibility."
-},
-{
-"address": "Plac Solny 11",
-"area": "Old Town",
-"city": "Wrocław",
-"created": 1797031000007,
-"dry": "Say \"stirred and bitter, Negroni style\" and let them build it.",
-"hours": "Listed as Tue to Thu and Sun 17:00 to 24:00, Fri and Sat to 02:00, closed Mon. Check before going.",
-"id": "incognito",
-"intro": "A hidden cellar bar under a café on Plac Solny. Nice surprise if you don't know it's there.",
-"lat": 51.1092,
-"lng": 17.029,
-"menu": "No printed menu. Every drink is made to order.",
-"name": "Cocktail Bar by Incognito",
-"rank": 24,
-"stars": 2,
-"tags": [
-"hidden bar",
-"no menu",
-"cellar"
-],
-"tip": "Walk into the Kofeina café and head downstairs.",
-"vibe": "Red brick cellar."
 },
 {
 "address": "Amarantou 45. Pin is approximate.",
@@ -388,7 +365,7 @@ window.BARS=[
 "lng": 6.1592,
 "menu": "Gin is the star. The Gin Tonic list is built around a flavour wheel, with three price tiers depending on how rare the gin is. There's also a short list of house cocktails at 17 CHF, each named after a person, and a \"Création\" option where you let the bartenders surprise you.\nOur menu photo is the winter 2023 to 2024 card, so the cocktails may have changed.",
 "name": "Les Frangins Eaux-Vives",
-"rank": 27,
+"rank": 25,
 "stars": 2,
 "tags": [
 "gin bar",
@@ -397,27 +374,6 @@ window.BARS=[
 ],
 "tip": "Rue Henri-Blanvalet, lined with bars, is just around the corner if you fancy carrying on.",
 "vibe": "A relaxed neighbourhood bar."
-},
-{
-"address": "Rzeźnicza 28-31",
-"area": "Old Town",
-"city": "Wrocław",
-"created": 1797031000008,
-"dry": "There's no menu here. With that whisky collection, ask for a Manhattan or a Boulevardier and let them choose the bottle.",
-"id": "max-dom-whisky",
-"intro": "Known for a huge whisky collection and showy cocktails.",
-"lat": 51.1118,
-"lng": 17.027,
-"menu": "Everything is made to order, without a printed list.",
-"name": "Coctail Bar Max & Dom Whisky",
-"rank": 23,
-"stars": 2,
-"tags": [
-"whisky",
-"no menu",
-"check it's open"
-],
-"tip": "One listing says this Wrocław branch has closed, so please check before you go."
 },
 {
 "address": "Floriana Straszewskiego 28",
@@ -458,7 +414,7 @@ window.BARS=[
 "lng": 21.001,
 "menu": "Signatures at around 68 to 69 PLN, each listed with its ABV and a strength rating. Expect hotel bar prices, but you're paying for the view.",
 "name": "Panorama Sky Bar",
-"rank": 32,
+"rank": 31,
 "stars": 1,
 "tags": [
 "rooftop",
@@ -473,21 +429,23 @@ window.BARS=[
 "area": "Nasyp",
 "city": "Wrocław",
 "created": 1797031000006,
-"dry": "Their seasonal list isn't online. Ask which drink on it is stirred, or go for a Boulevardier.",
+"dry": "Two stirred picks from the current menu.\nSazerac 3.0 (46 PLN): Wild Turkey Rye and brandy with Fernet Branca, cane sugar, Peychaud's bitters and absinthe. The Fernet gives the classic a darker, more bitter edge.\nTurf Club 3.0 (44 PLN): Tenjaku gin, dry vermouth, Luxardo Maraschino and grapefruit bitters. Dry and clean, a close cousin of the Martinez.",
 "id": "rusty-rat",
-"intro": "A fun, creative bar under the railway arches.",
+"intro": "A warm, creative bar under the railway arches on Nasyp, with a seasonal menu and well-balanced drinks.",
 "lat": 51.1005,
 "lng": 17.036,
-"menu": "Seasonal menus and their own recipes. They'll make you something off menu too.",
+"menu": "Seasonal menus built on their own recipes, with classics given a \"3.0\" update. The current list also has the New New Continental Sour, with Wild Turkey 81, vanilla, port and red wine, plus mulled wine for the cold months.",
 "name": "Rusty Rat",
-"rank": 25,
+"rank": 23,
 "stars": 2,
 "tags": [
 "seasonal menu",
-"creative",
+"railway arches",
 "burgers"
 ],
-"tip": "We still need to pin the exact spot, so check the address before you go."
+"tip": "Look for the brick arch with RUSTY RAT painted above the door, under the railway line. Their sister bar Proof is near Plac Solny if you want a second stop.",
+"drink": "Their Jesienny Mai Tai (46 PLN), an autumn Mai Tai with their own rum mix, roasted almonds, lime, orange, spicy ginger and a pinch of salt. And try one of their burgers.",
+"vibe": "Red brick vaults, dark wood and patterned floor tiles. Cosy inside, with a few tables out front when it's warm."
 },
 {
 "address": "Szeroka 2",
@@ -571,7 +529,7 @@ window.BARS=[
 "lng": 17.0365,
 "menu": "A short, easy list: spritzes, a few classics like a Paloma and a G&T, five house cocktails at 32 PLN and one litre pitchers for groups. Plenty of craft beer too.",
 "name": "Szklarnia",
-"rank": 29,
+"rank": 27,
 "stars": 1,
 "tags": [
 "glass roof",
@@ -698,7 +656,7 @@ window.BARS=[
 "lng": 19.9437,
 "menu": "Creative cocktails, and some bar food too if you're hungry.",
 "name": "William Rabbit & Co",
-"rank": 28,
+"rank": 26,
 "stars": 1.5,
 "tags": [
 "special atmosphere",
@@ -720,7 +678,7 @@ window.BARS=[
 "lng": 19.0175,
 "menu": "Twelve numbered signatures and a long list of classics. The signatures are named by number only, with the ingredients and a short taste guide for each.",
 "name": "Żółte Drzwi",
-"rank": 30,
+"rank": 29,
 "stars": 1,
 "tags": [
 "Silesia",
@@ -755,5 +713,28 @@ window.BARS=[
 }
 ],
 "created": 1797118000000
+},
+{
+"id": "salvador",
+"name": "Salvador La Hacienda de Uciecha",
+"city": "Wrocław",
+"area": "Old Town",
+"address": "Plac Solny 16 (entrance from Szajnochy)",
+"lat": 51.1093,
+"lng": 17.0302,
+"rank": 28,
+"stars": 1,
+"tags": [
+"Dalí theme",
+"big menu",
+"Plac Solny"
+],
+"intro": "A Dalí-themed cocktail house just off Plac Solny. Come for the surreal rooms as much as the drinks.",
+"vibe": "Several rooms spread through an old building, with surreal touches like chairs hanging upside down from the ceiling.",
+"menu": "A very long cocktail list, from easy crowd-pleasers to stronger stuff.",
+"dry": "With a list this long, ask the bartender which drink on it is the most spirit-forward, or go for a Sazerac.",
+"tip": "The way in is from Szajnochy street, not from the square itself.",
+"hours": "Listed as Tue to Sun 17:00 to 01:00, closed Mon. Check before going.",
+"created": 1797205000000
 }
 ];
