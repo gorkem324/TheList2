@@ -226,7 +226,8 @@ const CITY={
  'Geneva':{c:[46.2055,6.1505],s:.016,lab:[['Pâquis',46.2125,6.1495],['Eaux-Vives',46.1995,6.1575],['Old Town',46.2000,6.1465],['Cornavin',46.2098,6.1415],['Lac Léman',46.2115,6.1590]],
    river:[[46.2035,6.1440],[46.2060,6.1490],[46.2085,6.1535],[46.2130,6.1590],[46.2190,6.1650]]},
  'Chișinău':{c:[47.0245,28.8330],s:.02,lab:[['Centru',47.0225,28.8300],['Ștefan cel Mare',47.0270,28.8390],['Arcul de Triumf',47.0262,28.8300],['Valea Morilor',47.0300,28.8150]]},
- 'Istanbul':{c:[40.9640,29.0760],s:.03,lab:[['Suadiye',40.9580,29.0860],['Bağdat Caddesi',40.9650,29.0700],['Erenköy',40.9730,29.0720],['Sea of Marmara',40.9520,29.0640]]}
+ 'Istanbul':{c:[40.9640,29.0760],s:.03,lab:[['Suadiye',40.9580,29.0860],['Bağdat Caddesi',40.9650,29.0700],['Erenköy',40.9730,29.0720],['Sea of Marmara',40.9520,29.0640]]},
+ 'Kyiv':{c:[50.4385,30.5200],s:.02,lab:[['Velyka Vasylkivska',50.4365,30.5175],['Bessarabska Sq',50.4418,30.5225],['Olimpiiska',50.4320,30.5165],['Khreshchatyk',50.4462,30.5235]]}
 };
 const POLAND=['Kraków','Warszawa','Gdańsk','Wrocław','Poznań','Katowice'];
 const PL={c:[45.6,17.0],s:20};
@@ -282,7 +283,7 @@ function baseMap(){
   }
   return s;
 }
-const COUNTRY=[['Polska',53.3,15.4],['Česko',49.3,14.6],['Nederland',53.9,4.6],['Schweiz',47.2,7.4],['Moldova',46.6,29.2],['Ελλάδα',39.6,21.4],['Türkiye',39.2,32.0]];
+const COUNTRY=[['Polska',53.3,15.4],['Česko',49.3,14.6],['Nederland',53.9,4.6],['Schweiz',47.2,7.4],['Moldova',46.6,29.2],['Ελλάδα',39.6,21.4],['Türkiye',39.2,32.0],['Україна',49.0,31.5]];
 const pinW=t=>Math.max(30,String(t).length*9+16);
 const pinSvg=(x,y,txt,on,id,title,act,sc,label,side='r')=>{const t=String(txt),w=pinW(t);return `<g class="pin" ${act}="${esc(id)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${sc.toFixed(3)})"><path d="M0 0 L-6 -9 H${-w/2+12} a12 12 0 0 1 -12 -12 v-4 a12 12 0 0 1 12 -12 H${w/2-12} a12 12 0 0 1 12 12 v4 a12 12 0 0 1 -12 12 H6 Z" fill="${on?'#13202f':'#1f5aa6'}" stroke="#fff" stroke-width="2.5"/><text y="-18" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="14" fill="#fff">${esc(t)}</text>${label?`<text class="pl" x="${side==='l'?-(w/2+6):w/2+6}" y="-17" font-size="14" text-anchor="${side==='l'?'end':'start'}">${esc(label)}</text>`:''}<title>${esc(title)}</title></g>`};
 /* place labels so they don't sit on top of other pins or labels: try right, then left, else hide */

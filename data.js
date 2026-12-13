@@ -63,7 +63,7 @@ window.BARS=[
 "lng": 6.1462,
 "menu": "Classic and modern drinks. Love on the Beat, with Zacapa 23 rum, is one of the signatures.",
 "name": "Bambou Speakeasy",
-"rank": 16,
+"rank": 17,
 "stars": 2.5,
 "tags": [
 "hidden bar",
@@ -86,7 +86,7 @@ window.BARS=[
 "lng": 29.08,
 "menu": "The Nazar arrives in a glass evil eye. The Künefe is pistachio, a wink at the dessert. There's a Yuzu too.",
 "name": "Bar Gabriel",
-"rank": 15,
+"rank": 16,
 "stars": 3,
 "tags": [
 "neighbourhood bar",
@@ -133,7 +133,7 @@ window.BARS=[
 "lng": 21.0121,
 "menu": "Seven bestsellers and two signature serves. The house thing is sorrel: a homemade sorrel lemonade in one of the bestsellers, and sorrel shots that come up again and again in reviews.\nThe food runs from oysters and antipasti to tartares and small brioche sandwiches.",
 "name": "Buns & Bottles",
-"rank": 21,
+"rank": 22,
 "stars": 2,
 "tags": [
 "signature cocktails",
@@ -156,7 +156,7 @@ window.BARS=[
 "lng": 28.8405,
 "menu": "Drinks are made to order, often with Moldovan flavours in them. People who've been say not every drink lands, but most do, and it's fun either way.\nThe peanut cocktail gets a lot of love.",
 "name": "Covor Speakeasy",
-"rank": 24,
+"rank": 25,
 "stars": 2,
 "tags": [
 "first speakeasy in Moldova",
@@ -178,7 +178,7 @@ window.BARS=[
 "lat": 54.3508,
 "lng": 18.6528,
 "name": "Craft Cocktails Szeroka",
-"rank": 22,
+"rank": 23,
 "stars": 2,
 "tags": [
 "temporarily closed",
@@ -202,7 +202,7 @@ window.BARS=[
 "lng": 21.0135,
 "menu": "The menu changes every few months, and the most recent theme we've seen was inspired by TV series. From our own photo of an earlier menu:\nEnter the Void (45 PLN): Woodford, Botucal rum, citrus shrub, mango tea with ginger, cinnamon and cardamom, milk-clarified.\nFuturita (54 PLN): tequila redistilled with coriander, agave, poblano liqueur, jalapeño brine and lime.\nKwaśna Marta (45 PLN): port, plum jam, lemon, maple, foam and wood smoke.\nMordor (49 PLN): smoky Benriach, overproof rum, blackberry, Fernet, walnut, bison grass absinthe and olive oil.",
 "name": "El Koktel",
-"rank": 12,
+"rank": 13,
 "stars": 3,
 "tags": [
 "basement bar",
@@ -226,7 +226,7 @@ window.BARS=[
 "lng": 18.6045,
 "menu": "Pairing is the whole point. The tasting menu can come with a cocktail pairing instead of wine, and the bar menu has a five-cocktail tasting flight of half portions.\nThe signatures are named after two ingredients, like \"dill and cucumber\" or \"quince and tea\", and each one lists its ABV. Every signature also comes in an alcohol-free version, so non-drinkers get the same menu. The back bar is huge, so they can make pretty much any classic too.",
 "name": "Eliksir",
-"rank": 13,
+"rank": 14,
 "stars": 3,
 "tags": [
 "cocktail and food pairing",
@@ -297,7 +297,7 @@ window.BARS=[
 "lng": 18.656,
 "menu": "Classics with a Great Gatsby theme and a big whisky list.",
 "name": "Gatsby Gdańsk",
-"rank": 30,
+"rank": 31,
 "stars": 1,
 "tags": [
 "Art Deco",
@@ -343,7 +343,7 @@ window.BARS=[
 "lng": 28.2205,
 "menu": "Twists on classics, plus drinks made to order.",
 "name": "The Last Butler",
-"rank": 17,
+"rank": 18,
 "stars": 2.5,
 "tags": [
 "1920s jazz bar",
@@ -365,7 +365,7 @@ window.BARS=[
 "lng": 6.1592,
 "menu": "Gin is the star. The Gin Tonic list is built around a flavour wheel, with three price tiers depending on how rare the gin is. There's also a short list of house cocktails at 17 CHF, each named after a person, and a \"Création\" option where you let the bartenders surprise you.\nOur menu photo is the winter 2023 to 2024 card, so the cocktails may have changed.",
 "name": "Les Frangins Eaux-Vives",
-"rank": 25,
+"rank": 26,
 "stars": 2,
 "tags": [
 "gin bar",
@@ -389,7 +389,7 @@ window.BARS=[
 "lng": 19.9332,
 "menu": "They make their own tinctures, and the list changes regularly, with classics alongside more experimental drinks.",
 "name": "Mercy Brown",
-"rank": 14,
+"rank": 15,
 "site": "https://www.mercybrown.pl",
 "stars": 3,
 "tags": [
@@ -414,7 +414,7 @@ window.BARS=[
 "lng": 21.001,
 "menu": "Signatures at around 68 to 69 PLN, each listed with its ABV and a strength rating. Expect hotel bar prices, but you're paying for the view.",
 "name": "Panorama Sky Bar",
-"rank": 31,
+"rank": 32,
 "stars": 1,
 "tags": [
 "rooftop",
@@ -436,7 +436,7 @@ window.BARS=[
 "lng": 17.036,
 "menu": "Seasonal menus built on their own recipes, with classics given a \"3.0\" update. The current list also has the New New Continental Sour, with Wild Turkey 81, vanilla, port and red wine, plus mulled wine for the cold months.",
 "name": "Rusty Rat",
-"rank": 23,
+"rank": 24,
 "stars": 2,
 "tags": [
 "seasonal menu",
@@ -460,7 +460,7 @@ window.BARS=[
 "lng": 19.9465,
 "menu": "Signature drinks with Middle Eastern accents like sumac, mace and pomegranate. Roykhik is mezcal, Cointreau, mango, habanero and sumac: spicy, smoky and sour. Masqat brings Luxardo Aperitivo, hibiscus and prosecco, and Kareem is a dessert drink of raisin-infused rum, cream, almond and chocolate.",
 "name": "Sababa",
-"rank": 19,
+"rank": 20,
 "stars": 2,
 "tags": [
 "hidden bar",
@@ -506,7 +506,7 @@ window.BARS=[
 "lng": 16.9052,
 "menu": "The classics are spot on: a beautifully balanced Negroni, a textbook Old Fashioned and a really well-made Mojito. The signature list changes regularly, and there are thoughtful mocktails too.\nThe highlight is creating your own drink with the bartender, a bit like painting your own picture. We won't spoil the details.",
 "name": "Sip Easy",
-"rank": 10,
+"rank": 11,
 "stars": 3,
 "tags": [
 "craft your own drink",
@@ -529,7 +529,7 @@ window.BARS=[
 "lng": 17.0365,
 "menu": "A short, easy list: spritzes, a few classics like a Paloma and a G&T, five house cocktails at 32 PLN and one litre pitchers for groups. Plenty of craft beer too.",
 "name": "Szklarnia",
-"rank": 27,
+"rank": 28,
 "stars": 1,
 "tags": [
 "glass roof",
@@ -576,7 +576,7 @@ window.BARS=[
 "lng": 19.0305,
 "menu": "There's a good balance of dry and sweet cocktails, so there's something for every mood.\nThe current menu is arranged by artistic discipline, turning tattooing, photography, fashion and architecture into drinks. The Pop Art cocktail, made with gin, an Italian bitter aperitif and rum, tastes of strawberries and cream.",
 "name": "The Art",
-"rank": 11,
+"rank": 12,
 "stars": 3,
 "tags": [
 "dry and sweet",
@@ -608,7 +608,7 @@ window.BARS=[
 "lng": 21.01,
 "menu": "They're into the history of bartending, from old classics to their own creations. Recent signatures have included Spicy Tommy (Patrón, lime, pineapple, habanero), El Mariachi Punch (Patrón, rhubarb, grapefruit, jalapeño, prosecco) and Pour Some Teeling On Me (Irish whiskey, strawberry, apricot, lemon, sparkling gunpowder cold brew).",
 "name": "The Roots Cocktail Bar & More",
-"rank": 20,
+"rank": 21,
 "stars": 2,
 "tags": [
 "history of cocktails",
@@ -656,7 +656,7 @@ window.BARS=[
 "lng": 19.9437,
 "menu": "Creative cocktails, and some bar food too if you're hungry.",
 "name": "William Rabbit & Co",
-"rank": 26,
+"rank": 27,
 "stars": 1.5,
 "tags": [
 "special atmosphere",
@@ -678,7 +678,7 @@ window.BARS=[
 "lng": 19.0175,
 "menu": "Twelve numbered signatures and a long list of classics. The signatures are named by number only, with the ingredients and a short taste guide for each.",
 "name": "Żółte Drzwi",
-"rank": 29,
+"rank": 30,
 "stars": 1,
 "tags": [
 "Silesia",
@@ -693,7 +693,7 @@ window.BARS=[
 "address": "Wojewódzka 21",
 "lat": 50.2556,
 "lng": 19.0215,
-"rank": 18,
+"rank": 19,
 "stars": 2,
 "tags": [
 "special recommendation",
@@ -722,7 +722,7 @@ window.BARS=[
 "address": "Plac Solny 16 (entrance from Szajnochy)",
 "lat": 51.1093,
 "lng": 17.0302,
-"rank": 28,
+"rank": 29,
 "stars": 1,
 "tags": [
 "Dalí theme",
@@ -736,5 +736,30 @@ window.BARS=[
 "tip": "The way in is from Szajnochy street, not from the square itself.",
 "hours": "Listed as Tue to Sun 17:00 to 01:00, closed Mon. Check before going.",
 "created": 1797205000000
+},
+{
+"id": "parovoz",
+"name": "Parovoz Speakeasy",
+"city": "Kyiv",
+"area": "Center",
+"address": "Velyka Vasylkivska 19, in the basement of the Kyiv cinema",
+"lat": 50.4378,
+"lng": 30.5195,
+"rank": 10,
+"stars": 3.5,
+"tags": [
+"speakeasy",
+"Kyiv classic",
+"ring the bell",
+"train carriage decor"
+],
+"intro": "One of Kyiv's best-known bars, hidden in the basement of one of the city's oldest cinemas. It became a speakeasy in 2013 and is still a cornerstone of the city's cocktail scene.",
+"vibe": "Parovoz means locomotive, and the room is built like an old train carriage, with retro details everywhere. Small, busy and full of life.",
+"menu": "Classics done properly plus their own creations, and proper food too, not just bar snacks. The team also runs a mixology school for bartenders.",
+"dry": "Their Old Fashioned, the house best-seller. If you want a twist, ask about the chocolate version.",
+"tip": "Go through the cinema lobby, turn left and take the stairs down. The door is closed, so ring the bell.\nIt's small, so book or come early. The bar has its own house rules: it's 21+ at the bar counter, coats go to the cloakroom, and smoking is only allowed in the smoking room.",
+"crew": "A professional, friendly team, and you can watch them work up close at the bar.",
+"site": "https://www.parovoz.bar",
+"created": 1797206000000
 }
 ];
