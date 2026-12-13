@@ -730,9 +730,9 @@ window.BARS=[
 "Plac Solny"
 ],
 "intro": "A Dalí-themed cocktail house just off Plac Solny. Come for the surreal rooms as much as the drinks.",
-"vibe": "Several rooms spread through an old building, with surreal touches like chairs hanging upside down from the ceiling.",
-"menu": "A very long cocktail list, from easy crowd-pleasers to stronger stuff.",
-"dry": "With a list this long, ask the bartender which drink on it is the most spirit-forward, or go for a Sazerac.",
+"vibe": "A vaulted cellar with a long, warmly lit back bar, plus several rooms spread through the old building with surreal touches like chairs hanging upside down from the ceiling.",
+"menu": "A long list split into house signatures and twisted classics, mostly between 30 and 40 PLN, so it's easy on the wallet for the Old Town.",
+"dry": "Johnnie Walker Black Ruby Negroni (40 PLN): Johnnie Walker Black Ruby, Campari, sweet vermouth and crème de mûre. A whisky Negroni with a blackberry edge.\nFor something lighter and floral, Paradoxe (37 PLN) is Finlandia vodka, Lillet, jasmine, bergamot and pear.",
 "tip": "The way in is from Szajnochy street, not from the square itself.",
 "hours": "Listed as Tue to Sun 17:00 to 01:00, closed Mon. Check before going.",
 "created": 1797205000000
