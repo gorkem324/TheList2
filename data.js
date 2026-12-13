@@ -567,7 +567,7 @@ window.BARS=[
 "area": "Śródmieście",
 "city": "Katowice",
 "created": 1797030500003,
-"crew": "Maciej Knapik, a well-known award-winning bartender, recently joined the team, and Dawid Stoch is excellent too.",
+"crew": "Dawid Stoch is excellent behind the bar, and the team knows the art-inspired menu inside out.",
 "dry": "Go for the art-inspired menu, and above all the David di Michelangelo, our favourite on it.\nIf you want something softer afterwards, the Pop Art is gin, an Italian bitter aperitif and rum. It's built like a Negroni, with strawberries-and-cream notes.",
 "hours": "Listed as Wed and Thu 18:00 to 00:00, Fri and Sat to 02:00, Sun to 23:00, closed Mon and Tue. Check before going.",
 "id": "the-art",
@@ -583,7 +583,7 @@ window.BARS=[
 "art",
 "open bar"
 ],
-"tip": "If Maciej or Dawid are working, ask what they'd drink tonight.",
+"tip": "If Dawid is working, ask what he'd drink tonight.",
 "vibe": "Art on every wall and an open bar in the middle of the room, so you can watch each drink being made.",
 "photos": [
 {
@@ -623,7 +623,7 @@ window.BARS=[
 "area": "Kazimierz",
 "city": "Kraków",
 "created": 1797030500006,
-"crew": "Look out for Kuba Piechowicz. The whole team is relaxed, welcoming and happy to talk you through the list.",
+"crew": "Award-winning bartender Maciej Knapik recently moved here from The Art, and Kuba Piechowicz is one to look out for too. The whole team is relaxed, welcoming and happy to talk you through the list.",
 "drink": "One of the carbonated drinks, if you want something lighter.",
 "dry": "Have a Cigar (46 PLN), named after the Pink Floyd song. A smoky Manhattan made with Woodford Reserve bourbon, tawny port, Madeira, cedar, cardamom and Ceylon tea. Nutty, smoky and intense, low on sweetness and fairly strong.",
 "id": "the-trust",
