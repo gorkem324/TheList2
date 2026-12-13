@@ -13,7 +13,7 @@ window.BARS=[
 "lng": 23.7268,
 "menu": "More than 400 rums. Tiki classics, then their own twists on them.",
 "name": "Baba au Rum",
-"rank": 5,
+"rank": 6,
 "stars": 3.5,
 "tags": [
 "400+ rums",
@@ -245,21 +245,22 @@ window.BARS=[
 "dry": "Two picks from \"The Greatest Show!\".\nHoudini (52 PLN): Mars Kasei Japanese whisky, Choya umeshu, Unicum, plum, mirin, soy sauce and sesame. The menu calls it dry and umami, and it's the closest thing to a stirred drink on the list.\nFortune Teller (40 PLN): Ojo de Tigre mezcal, Midori, absinthe, sage, lime and sugar cane vinegar. Slightly sour, herbal and smoky.",
 "hours": "Listed as 18:00 to 01:00, Fri and Sat to 02:00. Check before going.",
 "id": "flisak-76",
-"intro": "Elegant yet unpretentious, and the most mainstream of our top picks, in the best sense. The same family has run it since 1976, and the third generation is now in charge. In 2026 their menu was named Best Cocktail Menu Poland at the Bartenders' Choice Awards.",
+"intro": "Elegant yet unpretentious, and the most mainstream of our top picks, in the best sense. The same family has run it since 1976, and the third generation is in charge now. In 2026 their menu was named Best Cocktail Menu Poland at the Bartenders' Choice Awards.",
 "lat": 54.3497,
 "lng": 18.6553,
-"menu": "We especially enjoyed their dry cocktails.\nThe menus are themed, and the current one, \"The Greatest Show!\", is a vintage circus told through a pop-up book: Houdini, the Fortune Teller, the Fire Eater, a Rabbit out of a Hat. Earlier menus did the same with fairy tales, like Snow White and the Ugly Duckling.",
+"menu": "We especially enjoyed their dry cocktails.\nThe menus are themed, and the current one, \"The Greatest Show!\", is a vintage circus told through a pop-up book: Houdini, the Fortune Teller, the Fire Eater, a Rabbit out of a Hat. Earlier menus did the same with fairy tales, like Snow White and the Ugly Duckling.\nThe serves are half the fun. Some drinks come in playful vessels, like a perfume bottle with an atomiser or a miniature cannon. For something fruity, the Clown is gin, strawberry and shiso, carbonated.",
 "name": "Flisak '76",
-"rank": 9,
-"stars": 3,
+"rank": 5,
+"stars": 4,
 "tags": [
 "award winning",
 "Best Cocktail Menu 2026",
+"family run since 1976",
 "circus theme",
 "busy weekends"
 ],
 "tip": "It's always packed on Fridays and Saturdays, so book ahead or go midweek.",
-"vibe": "A handsome basement off Chlebnicka with a lively, buzzing crowd."
+"vibe": "A handsome basement off Chlebnicka, a minute from Long Market, with a lively, artsy crowd.\nIt opened in 1976 as a restaurant and pub, long before anyone in Poland talked about craft cocktails, and slowly grew into the bar it is today. That history is part of the charm: it feels lived in, not designed."
 },
 {
 "address": "Singel 460",
@@ -274,7 +275,7 @@ window.BARS=[
 "lng": 4.8909,
 "menu": "The menu traces how classic cocktails have evolved, so it's a great place to learn as well as drink. The house signature, the Flying Dutchmen Cocktail, combines Dutch genever, speculaas gum syrup and orange bitters. Behind the bar sit more than 800 spirits.",
 "name": "Flying Dutchmen Cocktails",
-"rank": 6,
+"rank": 7,
 "stars": 3.5,
 "tags": [
 "marvellous bartenders",
@@ -319,7 +320,7 @@ window.BARS=[
 "lng": 19.9399,
 "menu": "Omakase is the heart of it. The signature set of five cocktails changes every month and comes with a small snack alongside each drink. There are also tasting sets of whisky, gin or umeshu, six samples each.\nThey barrel-age cocktails too, for 10 to 20 days in European oak, which makes them drier and more herbal.",
 "name": "Hanashi Omakase Bar",
-"rank": 8,
+"rank": 9,
 "stars": 3.5,
 "tags": [
 "special recommendation",
@@ -524,7 +525,7 @@ window.BARS=[
 "lng": 14.4372,
 "menu": "Tropical and playful. Zazu is rum, pineapple, Campari and coconut oil. Blazovice is plum, mead, amaretto and green tea.",
 "name": "Savage Bar",
-"rank": 7,
+"rank": 8,
 "site": "https://www.savagebar.cz",
 "stars": 3.5,
 "tags": [
