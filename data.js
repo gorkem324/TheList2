@@ -350,6 +350,29 @@ window.BARS=[
 "vibe": "Inside an old 19th century building."
 },
 {
+"address": "Turab Sk. 6A, Suadiye",
+"area": "Suadiye, Kadıköy",
+"city": "Istanbul",
+"created": 1797031400004,
+"drink": "The Künefe, if only to see how they pull it off.",
+"dry": "Their house list leans aromatic: the Nazar is fennel and absinthe. If you want it drier and more bitter, ask for a Boulevardier and see what twist they give it.",
+"id": "bar-gabriel",
+"intro": "A proper neighbourhood bar on the Asian side, opened by bartender Osman Baycan. Regulars, retro decor, and drinks with Turkish touches.",
+"lat": 40.9605,
+"lng": 29.08,
+"menu": "The Nazar arrives in a glass evil eye. The Künefe is pistachio, a wink at the dessert. There's a Yuzu too.",
+"name": "Bar Gabriel",
+"rank": 15,
+"stars": 3,
+"tags": [
+"neighbourhood bar",
+"Turkish twists",
+"Asian side"
+],
+"tip": "Make an evening of it in Kadıköy first, then head to Suadiye.",
+"vibe": "Small and laid back. People come to talk, not to be seen."
+},
+{
 "address": "Floriana Straszewskiego 28",
 "area": "Old Town",
 "city": "Kraków",
@@ -363,9 +386,9 @@ window.BARS=[
 "lng": 19.9332,
 "menu": "They make their own tinctures, and the list changes regularly, with classics alongside more experimental drinks.",
 "name": "Mercy Brown",
-"rank": 15,
+"rank": 16,
 "site": "https://www.mercybrown.pl",
-"stars": 3,
+"stars": 2.5,
 "tags": [
 "speakeasy",
 "live jazz",
@@ -375,29 +398,6 @@ window.BARS=[
 ],
 "tip": "Ask the man at the desk inside the restaurant to take you to Mercy Brown.\nBook ahead for weekends.\nCan't choose? Ask them to surprise you.",
 "vibe": "Velvet, low light and an old-school feel. Some nights bring live jazz or burlesque."
-},
-{
-"address": "Turab Sk. 6A, Suadiye",
-"area": "Suadiye, Kadıköy",
-"city": "Istanbul",
-"created": 1797031400004,
-"drink": "The Künefe, if only to see how they pull it off.",
-"dry": "Their house list leans aromatic: the Nazar is fennel and absinthe. If you want it drier and more bitter, ask for a Boulevardier and see what twist they give it.",
-"id": "bar-gabriel",
-"intro": "A proper neighbourhood bar on the Asian side, opened by bartender Osman Baycan. Regulars, retro decor, and drinks with Turkish touches.",
-"lat": 40.9605,
-"lng": 29.08,
-"menu": "The Nazar arrives in a glass evil eye. The Künefe is pistachio, a wink at the dessert. There's a Yuzu too.",
-"name": "Bar Gabriel",
-"rank": 16,
-"stars": 3,
-"tags": [
-"neighbourhood bar",
-"Turkish twists",
-"Asian side"
-],
-"tip": "Make an evening of it in Kadıköy first, then head to Suadiye.",
-"vibe": "Small and laid back. People come to talk, not to be seen."
 },
 {
 "address": "Rue de Monthoux 62, inside Chez Piaf",
