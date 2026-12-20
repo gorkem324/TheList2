@@ -373,6 +373,29 @@ window.BARS=[
 "vibe": "Small and laid back. People come to talk, not to be seen."
 },
 {
+"id": "frontier",
+"name": "Frontier Cocktail Bar",
+"city": "Rzeszów",
+"area": "Old Town",
+"address": "Berka Joselewicza 6/1A",
+"lat": 50.0372,
+"lng": 22.0066,
+"rank": 16,
+"stars": 3,
+"tags": [
+"worth the drive",
+"signature cocktails",
+"zodiac menu"
+],
+"intro": "A real treasure for Rzeszów. If you're in the city, go. If you're nearby, it's worth a short drive just to drink here (with someone else driving, of course).",
+"vibe": "A small cocktail bar a few steps from the Rynek, with house cocktails and a relaxed crowd.",
+"menu": "The newer menu is built around the zodiac: each sign gets its own card with a drink, the botanicals behind it and a short story. Most drinks sit under 40 PLN.",
+"dry": "Wężownik (Ophiuchus): Johnnie Walker Blue Label, red vermouth, Peychaud's, rose aperitivo, honey and saffron. Stirred, rich and the special one at 130 PLN. For a lighter pick, Panna (Virgo): Tanqueray, gunpowder tea, linden, honey, chamomile and lemon balm. Dry, fresh and clean.",
+"hours": "Listed as Tue to Sun 18:00 to 02:00, closed Mondays. Check before going.",
+"tip": "Don't drink and drive. If you come from out of town, sort out a lift or stay the night.",
+"created": 1797788500000
+},
+{
 "address": "Floriana Straszewskiego 28",
 "area": "Old Town",
 "city": "Kraków",
@@ -386,7 +409,7 @@ window.BARS=[
 "lng": 19.9332,
 "menu": "They make their own tinctures, and the list changes regularly, with classics alongside more experimental drinks.",
 "name": "Mercy Brown",
-"rank": 16,
+"rank": 17,
 "site": "https://www.mercybrown.pl",
 "stars": 2.5,
 "tags": [
@@ -412,7 +435,7 @@ window.BARS=[
 "lng": 6.1462,
 "menu": "Classic and modern drinks. Love on the Beat, with Zacapa 23 rum, is one of the signatures.",
 "name": "Bambou Speakeasy",
-"rank": 17,
+"rank": 18,
 "stars": 2.5,
 "tags": [
 "hidden bar",
@@ -434,7 +457,7 @@ window.BARS=[
 "lng": 28.2205,
 "menu": "Twists on classics, plus drinks made to order.",
 "name": "The Last Butler",
-"rank": 18,
+"rank": 19,
 "stars": 2.5,
 "tags": [
 "1920s jazz bar",
@@ -452,7 +475,7 @@ window.BARS=[
 "address": "Wojewódzka 21",
 "lat": 50.2556,
 "lng": 19.0215,
-"rank": 19,
+"rank": 20,
 "stars": 2,
 "tags": [
 "special recommendation",
@@ -486,7 +509,7 @@ window.BARS=[
 "lng": 19.9465,
 "menu": "Signature drinks with Middle Eastern accents like sumac, mace and pomegranate. Roykhik is mezcal, Cointreau, mango, habanero and sumac: spicy, smoky and sour. Masqat brings Luxardo Aperitivo, hibiscus and prosecco, and Kareem is a dessert drink of raisin-infused rum, cream, almond and chocolate.",
 "name": "Sababa",
-"rank": 20,
+"rank": 21,
 "stars": 2,
 "tags": [
 "hidden bar",
@@ -508,7 +531,7 @@ window.BARS=[
 "lng": 21.01,
 "menu": "They're into the history of bartending, from old classics to their own creations. Recent signatures have included Spicy Tommy (Patrón, lime, pineapple, habanero), El Mariachi Punch (Patrón, rhubarb, grapefruit, jalapeño, prosecco) and Pour Some Teeling On Me (Irish whiskey, strawberry, apricot, lemon, sparkling gunpowder cold brew).",
 "name": "The Roots Cocktail Bar & More",
-"rank": 21,
+"rank": 22,
 "stars": 2,
 "tags": [
 "history of cocktails",
@@ -532,7 +555,7 @@ window.BARS=[
 "lng": 21.0121,
 "menu": "Seven bestsellers and two signature serves. The house thing is sorrel: a homemade sorrel lemonade in one of the bestsellers, and sorrel shots that come up again and again in reviews.\nThe food runs from oysters and antipasti to tartares and small brioche sandwiches.",
 "name": "Buns & Bottles",
-"rank": 22,
+"rank": 23,
 "stars": 2,
 "tags": [
 "signature cocktails",
@@ -553,7 +576,7 @@ window.BARS=[
 "lat": 54.3508,
 "lng": 18.6528,
 "name": "Craft Cocktails Szeroka",
-"rank": 23,
+"rank": 24,
 "stars": 2,
 "tags": [
 "temporarily closed",
@@ -576,7 +599,7 @@ window.BARS=[
 "lng": 17.036,
 "menu": "Seasonal menus built on their own recipes, with classics given a \"3.0\" update. The current list also has the New New Continental Sour, with Wild Turkey 81, vanilla, port and red wine, plus mulled wine for the cold months.",
 "name": "Rusty Rat",
-"rank": 24,
+"rank": 25,
 "stars": 2,
 "tags": [
 "seasonal menu",
@@ -601,7 +624,7 @@ window.BARS=[
 "lng": 28.8405,
 "menu": "Drinks are made to order, often with Moldovan flavours in them. People who've been say not every drink lands, but most do, and it's fun either way.\nThe peanut cocktail gets a lot of love.",
 "name": "Covor Speakeasy",
-"rank": 25,
+"rank": 26,
 "stars": 2,
 "tags": [
 "first speakeasy in Moldova",
@@ -623,7 +646,7 @@ window.BARS=[
 "lng": 6.1592,
 "menu": "Gin is the star. The Gin Tonic list is built around a flavour wheel, with three price tiers depending on how rare the gin is. There's also a short list of house cocktails at 17 CHF, each named after a person, and a \"Création\" option where you let the bartenders surprise you.\nOur menu photo is the winter 2023 to 2024 card, so the cocktails may have changed.",
 "name": "Les Frangins Eaux-Vives",
-"rank": 26,
+"rank": 27,
 "stars": 2,
 "tags": [
 "gin bar",
@@ -641,7 +664,7 @@ window.BARS=[
 "address": "Rue des Savoises 19",
 "lat": 46.1985,
 "lng": 6.1392,
-"rank": 27,
+"rank": 28,
 "stars": 2,
 "tags": [
 "speakeasy",
@@ -669,7 +692,7 @@ window.BARS=[
 "lng": 19.9437,
 "menu": "Creative cocktails, and some bar food too if you're hungry.",
 "name": "William Rabbit & Co",
-"rank": 28,
+"rank": 29,
 "stars": 1.5,
 "tags": [
 "special atmosphere",
@@ -687,7 +710,7 @@ window.BARS=[
 "address": "Dietla 49",
 "lat": 50.05225,
 "lng": 19.94258,
-"rank": 29,
+"rank": 30,
 "stars": 1.5,
 "tags": [
 "special recommendation",
@@ -714,7 +737,7 @@ window.BARS=[
 "lng": 17.0365,
 "menu": "A short, easy list: spritzes, a few classics like a Paloma and a G&T, five house cocktails at 32 PLN and one litre pitchers for groups. Plenty of craft beer too.",
 "name": "Szklarnia",
-"rank": 30,
+"rank": 31,
 "stars": 1,
 "tags": [
 "glass roof",
@@ -731,7 +754,7 @@ window.BARS=[
 "address": "Plac Solny 16 (entrance from Szajnochy)",
 "lat": 51.1093,
 "lng": 17.0302,
-"rank": 31,
+"rank": 32,
 "stars": 1,
 "tags": [
 "Dalí theme",
@@ -758,7 +781,7 @@ window.BARS=[
 "lng": 19.0175,
 "menu": "Twelve numbered signatures and a long list of classics. The signatures are named by number only, with the ingredients and a short taste guide for each.",
 "name": "Żółte Drzwi",
-"rank": 32,
+"rank": 33,
 "stars": 1,
 "tags": [
 "Silesia",
@@ -777,7 +800,7 @@ window.BARS=[
 "lng": 18.656,
 "menu": "Classics with a Great Gatsby theme and a big whisky list.",
 "name": "Gatsby Gdańsk",
-"rank": 33,
+"rank": 34,
 "stars": 1,
 "tags": [
 "Art Deco",
@@ -798,7 +821,7 @@ window.BARS=[
 "lng": 21.001,
 "menu": "Signatures at around 68 to 69 PLN, each listed with its ABV and a strength rating. Expect hotel bar prices, but you're paying for the view.",
 "name": "Panorama Sky Bar",
-"rank": 34,
+"rank": 35,
 "stars": 1,
 "tags": [
 "rooftop",
@@ -816,7 +839,7 @@ window.BARS=[
 "address": "Lara Cd. No:161, Muratpaşa",
 "lat": 36.8655,
 "lng": 30.735,
-"rank": 35,
+"rank": 36,
 "stars": 1,
 "tags": [
 "signature cocktails",
