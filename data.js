@@ -634,6 +634,29 @@ window.BARS=[
 "vibe": "A relaxed neighbourhood bar."
 },
 {
+"id": "le-verre-a-monique",
+"name": "Le Verre à Monique",
+"city": "Geneva",
+"area": "Plainpalais",
+"address": "Rue des Savoises 19",
+"lat": 46.1985,
+"lng": 6.1392,
+"rank": 27,
+"stars": 2,
+"tags": [
+"speakeasy",
+"prohibition style",
+"unmarked door"
+],
+"intro": "A speakeasy on a quiet side street near Plainpalais, styled after prohibition era America. Nothing on the windows tells you it's a bar.",
+"vibe": "Dim, cosy and a bit glamorous, with a 1950s feel to the decor. More of a cocktail bar than a party.",
+"menu": "Signatures grouped by flavour, like Citrussy and Woodland & Bramble, written in English and French. Most cocktails are 17.90 CHF.",
+"dry": "Corpse Reviver No.2: gin, Cointreau, Lillet Blanc and lemon in equal parts, with a barspoon of Swiss absinthe. Sharp and clean. If you like mezcal, the Metropolis is the second pick.",
+"hours": "Listed as Tue and Wed 17:30 to 24:00, Thu to 01:00, Fri to 02:00, Sat 19:00 to 02:00. Closed Sun and Mon. Check before going.",
+"tip": "Look for the unmarked windows on Rue des Savoises. You can reserve ahead.",
+"created": 1797785000000
+},
+{
 "address": "Bożego Ciała 12",
 "area": "Kazimierz",
 "city": "Kraków",
@@ -646,7 +669,7 @@ window.BARS=[
 "lng": 19.9437,
 "menu": "Creative cocktails, and some bar food too if you're hungry.",
 "name": "William Rabbit & Co",
-"rank": 27,
+"rank": 28,
 "stars": 1.5,
 "tags": [
 "special atmosphere",
@@ -664,7 +687,7 @@ window.BARS=[
 "address": "Dietla 49",
 "lat": 50.05225,
 "lng": 19.94258,
-"rank": 28,
+"rank": 29,
 "stars": 1.5,
 "tags": [
 "special recommendation",
@@ -691,7 +714,7 @@ window.BARS=[
 "lng": 17.0365,
 "menu": "A short, easy list: spritzes, a few classics like a Paloma and a G&T, five house cocktails at 32 PLN and one litre pitchers for groups. Plenty of craft beer too.",
 "name": "Szklarnia",
-"rank": 29,
+"rank": 30,
 "stars": 1,
 "tags": [
 "glass roof",
@@ -708,7 +731,7 @@ window.BARS=[
 "address": "Plac Solny 16 (entrance from Szajnochy)",
 "lat": 51.1093,
 "lng": 17.0302,
-"rank": 30,
+"rank": 31,
 "stars": 1,
 "tags": [
 "Dalí theme",
@@ -735,7 +758,7 @@ window.BARS=[
 "lng": 19.0175,
 "menu": "Twelve numbered signatures and a long list of classics. The signatures are named by number only, with the ingredients and a short taste guide for each.",
 "name": "Żółte Drzwi",
-"rank": 31,
+"rank": 32,
 "stars": 1,
 "tags": [
 "Silesia",
@@ -754,7 +777,7 @@ window.BARS=[
 "lng": 18.656,
 "menu": "Classics with a Great Gatsby theme and a big whisky list.",
 "name": "Gatsby Gdańsk",
-"rank": 32,
+"rank": 33,
 "stars": 1,
 "tags": [
 "Art Deco",
@@ -775,7 +798,7 @@ window.BARS=[
 "lng": 21.001,
 "menu": "Signatures at around 68 to 69 PLN, each listed with its ABV and a strength rating. Expect hotel bar prices, but you're paying for the view.",
 "name": "Panorama Sky Bar",
-"rank": 33,
+"rank": 34,
 "stars": 1,
 "tags": [
 "rooftop",
