@@ -720,7 +720,7 @@ window.BARS=[
 "intro": "A real treasure for Rzeszów. There's no other bar like it in or around the city, which is why it's worth a short drive just to drink here (with someone else driving, of course).",
 "vibe": "A small cocktail bar just off the Rynek, built around its own signature drinks.",
 "menu": "The newer menu is built around the zodiac: each sign gets its own card with a drink, the botanicals behind it and a short story. Most drinks sit under 40 PLN.",
-"dry": "Wężownik (Ophiuchus): Johnnie Walker Blue Label, red vermouth, Peychaud's, rose aperitivo, honey and saffron. Rich, built like a Manhattan, and the special one at 130 PLN. For a lighter pick, Panna (Virgo): Tanqueray, gunpowder tea, linden, honey, chamomile and lemon balm. Dry, fresh and clean.",
+"dry": "Panna (Virgo), 38 PLN: Tanqueray, gunpowder tea, linden, honey, chamomile and lemon balm. Dry, fresh and clean. If you want to splurge, there's Wężownik (Ophiuchus) at 130 PLN: Johnnie Walker Blue Label, red vermouth, Peychaud's, rose aperitivo, honey and saffron. Rich and Manhattan-like, but most of that price is the Blue Label.",
 "hours": "Listed as Tue to Sun 18:00 to 02:00, closed Mondays. Check before going.",
 "tip": "Don't drink and drive. If you come from out of town, sort out a lift or stay the night.",
 "created": 1797788500000
