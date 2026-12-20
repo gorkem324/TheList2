@@ -807,5 +807,27 @@ window.BARS=[
 ],
 "tip": "Go for sunset, then head somewhere else for serious drinks. Buns & Bottles and Backroom are both around 15 to 20 minutes away on foot.",
 "vibe": "Top of the Marriott. Dress smart."
+},
+{
+"id": "rufus",
+"name": "Rufus Cocktail Bar",
+"city": "Antalya",
+"area": "Şirinyalı, Lara",
+"address": "Lara Cd. No:161, Muratpaşa",
+"lat": 36.8655,
+"lng": 30.735,
+"rank": 35,
+"stars": 1,
+"tags": [
+"signature cocktails",
+"only one in town"
+],
+"intro": "In our view, the only proper cocktail bar in Antalya. If you're in the city and want a real cocktail, this is where you go.",
+"vibe": "Red lighting, marble topped tables and a stained glass panel behind the bar. Moody and modern, with a terrace outside.",
+"menu": "A one page signature menu where every drink has its own animal drawing, its ABV and a few words on taste. Each signature is 720 TL.",
+"dry": "Primal: Johnnie Walker Black Label, red apple, bergamot cordial and Ceylon tea. Smoky, fresh and lightly fizzy. For something saltier, try Grace: Don Julio Blanco, green apple, IPA cordial and sesame oil sea salt.",
+"hours": "Listed as Tue to Sun 17:00 to 02:00, closed Mondays. Check before going.",
+"tip": "Reservations are taken by phone on +90 531 947 93 88.",
+"created": 1797787900000
 }
 ];
