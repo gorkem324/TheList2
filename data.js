@@ -350,29 +350,6 @@ window.BARS=[
 "vibe": "Inside an old 19th century building."
 },
 {
-"address": "Turab Sk. 6A, Suadiye",
-"area": "Suadiye, Kadıköy",
-"city": "Istanbul",
-"created": 1797031400004,
-"drink": "The Künefe, if only to see how they pull it off.",
-"dry": "Their house list leans aromatic: the Nazar is fennel and absinthe. If you want it drier and more bitter, ask for a Boulevardier and see what twist they give it.",
-"id": "bar-gabriel",
-"intro": "A proper neighbourhood bar on the Asian side, opened by bartender Osman Baycan. Regulars, retro decor, and drinks with Turkish touches.",
-"lat": 40.9605,
-"lng": 29.08,
-"menu": "The Nazar arrives in a glass evil eye. The Künefe is pistachio, a wink at the dessert. There's a Yuzu too.",
-"name": "Bar Gabriel",
-"rank": 15,
-"stars": 3,
-"tags": [
-"neighbourhood bar",
-"Turkish twists",
-"Asian side"
-],
-"tip": "Make an evening of it in Kadıköy first, then head to Suadiye.",
-"vibe": "Small and laid back. People come to talk, not to be seen."
-},
-{
 "address": "Floriana Straszewskiego 28",
 "area": "Old Town",
 "city": "Kraków",
@@ -386,7 +363,7 @@ window.BARS=[
 "lng": 19.9332,
 "menu": "They make their own tinctures, and the list changes regularly, with classics alongside more experimental drinks.",
 "name": "Mercy Brown",
-"rank": 16,
+"rank": 15,
 "site": "https://www.mercybrown.pl",
 "stars": 2.5,
 "tags": [
@@ -412,7 +389,7 @@ window.BARS=[
 "lng": 6.1462,
 "menu": "Classic and modern drinks. Love on the Beat, with Zacapa 23 rum, is one of the signatures.",
 "name": "Bambou Speakeasy",
-"rank": 17,
+"rank": 16,
 "stars": 2.5,
 "tags": [
 "hidden bar",
@@ -434,7 +411,7 @@ window.BARS=[
 "lng": 28.2205,
 "menu": "Twists on classics, plus drinks made to order.",
 "name": "The Last Butler",
-"rank": 18,
+"rank": 17,
 "stars": 2.5,
 "tags": [
 "1920s jazz bar",
@@ -443,6 +420,29 @@ window.BARS=[
 ],
 "tip": "Go early, or grab a seat outside.",
 "vibe": "Dim and cosy with leather sofas and jazz. Small inside, and it fills up."
+},
+{
+"address": "Turab Sk. 6A, Suadiye",
+"area": "Suadiye, Kadıköy",
+"city": "Istanbul",
+"created": 1797031400004,
+"drink": "The Künefe, if only to see how they pull it off.",
+"dry": "Their house list leans aromatic: the Nazar is fennel and absinthe. If you want it drier and more bitter, ask for a Boulevardier and see what twist they give it.",
+"id": "bar-gabriel",
+"intro": "A proper neighbourhood bar on the Asian side, opened by bartender Osman Baycan. Regulars, retro decor, and drinks with Turkish touches.",
+"lat": 40.9605,
+"lng": 29.08,
+"menu": "The Nazar arrives in a glass evil eye. The Künefe is pistachio, a wink at the dessert. There's a Yuzu too.",
+"name": "Bar Gabriel",
+"rank": 18,
+"stars": 2.5,
+"tags": [
+"neighbourhood bar",
+"Turkish twists",
+"Asian side"
+],
+"tip": "Make an evening of it in Kadıköy first, then head to Suadiye.",
+"vibe": "Small and laid back. People come to talk, not to be seen."
 },
 {
 "id": "toy-store",
@@ -726,6 +726,29 @@ window.BARS=[
 "created": 1797788500000
 },
 {
+"id": "mathildas",
+"name": "Mathilda's Cocktail Bar",
+"city": "Istanbul",
+"area": "Kadıköy (Caferağa)",
+"address": "Caferağa, Sakız Sk. No:10/A, Kadıköy",
+"lat": 40.9857,
+"lng": 29.0272,
+"rank": 31,
+"stars": 1.5,
+"tags": [
+"ask the bartender",
+"creative signatures",
+"Asian side"
+],
+"intro": "A Kadıköy cocktail bar with a serious signature list. Ask for Yağmur behind the bar, who is very good and will pick a drink that suits you.",
+"vibe": "A neighbourhood bar on a small street between the Kadıköy market and the sea, with a kitchen too.",
+"menu": "A long signature list built with acid blends, hydrosols, house cordials and fermented ingredients like white miso, plus a classics page. Signatures are 790 TL each.",
+"dry": "Ritual: Bulldog gin, geranium, palo santo and acid blend. Dry, sour and strong, with a long woody finish that stays with you. For something stirred, ask for a Mezcal Boulevardier, 1.5 mezcal to 1 Campari and 1 Cocchi vermouth.",
+"hours": "Listed as 15:00 to 02:00, Fri and Sat 14:00 to 03:00, Sun 14:00 to 02:00. Check before going.",
+"tip": "Tell the bartender what you like (we said sour, strong and dry) and let them choose.",
+"created": 1798322000000
+},
+{
 "address": "Ofiar Oświęcimskich 19",
 "area": "Old Town",
 "city": "Wrocław",
@@ -737,7 +760,7 @@ window.BARS=[
 "lng": 17.0365,
 "menu": "A short, easy list: spritzes, a few classics like a Paloma and a G&T, five house cocktails at 32 PLN and one litre pitchers for groups. Plenty of craft beer too.",
 "name": "Szklarnia",
-"rank": 31,
+"rank": 32,
 "stars": 1,
 "tags": [
 "glass roof",
@@ -754,7 +777,7 @@ window.BARS=[
 "address": "Plac Solny 16 (entrance from Szajnochy)",
 "lat": 51.1093,
 "lng": 17.0302,
-"rank": 32,
+"rank": 33,
 "stars": 1,
 "tags": [
 "Dalí theme",
@@ -781,7 +804,7 @@ window.BARS=[
 "lng": 19.0175,
 "menu": "Twelve numbered signatures and a long list of classics. The signatures are named by number only, with the ingredients and a short taste guide for each.",
 "name": "Żółte Drzwi",
-"rank": 33,
+"rank": 34,
 "stars": 1,
 "tags": [
 "Silesia",
@@ -800,7 +823,7 @@ window.BARS=[
 "lng": 18.656,
 "menu": "Classics with a Great Gatsby theme and a big whisky list.",
 "name": "Gatsby Gdańsk",
-"rank": 34,
+"rank": 35,
 "stars": 1,
 "tags": [
 "Art Deco",
@@ -821,7 +844,7 @@ window.BARS=[
 "lng": 21.001,
 "menu": "Signatures at around 68 to 69 PLN, each listed with its ABV and a strength rating. Expect hotel bar prices, but you're paying for the view.",
 "name": "Panorama Sky Bar",
-"rank": 35,
+"rank": 36,
 "stars": 1,
 "tags": [
 "rooftop",
@@ -839,7 +862,7 @@ window.BARS=[
 "address": "Lara Cd. No:161, Muratpaşa",
 "lat": 36.8655,
 "lng": 30.735,
-"rank": 36,
+"rank": 37,
 "stars": 1,
 "tags": [
 "signature cocktails",
