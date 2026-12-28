@@ -172,29 +172,6 @@ window.BARS=[
 "vibe": "Cosy and intimate, tucked into a historic canal house on the Singel."
 },
 {
-"address": "Anny Letenské 936/18",
-"area": "Vinohrady",
-"city": "Praha",
-"created": 1797031200000,
-"dry": "Zazu has Campari in it, but with pineapple and coconut it's tropical rather than dry. For something properly dry, ask for a rum Manhattan.",
-"hours": "Listed as 16:00 to 24:00, Fri and Sat to 02:00, Sun to 22:00. Check before going.",
-"id": "savage",
-"intro": "A jungle themed bar in Vinohrady, opened by two Czech flair bartenders who met in London, Carola Urru and Štěpán Šimánek.",
-"lat": 50.0788,
-"lng": 14.4372,
-"menu": "Tropical and playful. Zazu is rum, pineapple, Campari and coconut oil. Blazovice is plum, mead, amaretto and green tea.",
-"name": "Savage Bar",
-"rank": 8,
-"site": "https://www.savagebar.cz",
-"stars": 3.5,
-"tags": [
-"jungle theme",
-"flair bartenders",
-"Prague"
-],
-"tip": "Riegrovy sady is right nearby. Catch the sunset there, then walk down."
-},
-{
 "address": "św. Gertrudy 10",
 "area": "Old Town",
 "city": "Kraków",
@@ -208,7 +185,7 @@ window.BARS=[
 "lng": 19.9399,
 "menu": "Omakase is the heart of it. The signature set of five cocktails changes every month and comes with a small snack alongside each drink. There are also tasting sets of whisky, gin or umeshu, six samples each.\nThey barrel-age cocktails too, for 10 to 20 days in European oak, which makes them drier and more herbal.",
 "name": "Hanashi Omakase Bar",
-"rank": 9,
+"rank": 8,
 "stars": 3.5,
 "tags": [
 "special recommendation",
@@ -227,7 +204,7 @@ window.BARS=[
 "address": "Velyka Vasylkivska 19, in the basement of the Kyiv cinema",
 "lat": 50.4378,
 "lng": 30.5195,
-"rank": 10,
+"rank": 9,
 "stars": 3.5,
 "tags": [
 "speakeasy",
@@ -257,7 +234,7 @@ window.BARS=[
 "lng": 16.9052,
 "menu": "The classics are spot on: a beautifully balanced Negroni, a textbook Old Fashioned and a really well-made Mojito. The signature list changes regularly, and there are thoughtful mocktails too.\nThe highlight is creating your own drink with the bartender, a bit like painting your own picture. We won't spoil the details.",
 "name": "Sip Easy",
-"rank": 11,
+"rank": 10,
 "stars": 3,
 "tags": [
 "craft your own drink",
@@ -282,7 +259,7 @@ window.BARS=[
 "lng": 19.0305,
 "menu": "There's a good balance of dry and sweet cocktails, so there's something for every mood.\nThe current menu is arranged by artistic discipline, turning tattooing, photography, fashion and architecture into drinks. The Pop Art cocktail, made with gin, an Italian bitter aperitif and rum, tastes of strawberries and cream.",
 "name": "The Art",
-"rank": 12,
+"rank": 11,
 "stars": 3,
 "tags": [
 "dry and sweet",
@@ -315,7 +292,7 @@ window.BARS=[
 "lng": 21.0135,
 "menu": "The menu changes every few months, and the most recent theme we've seen was inspired by TV series. From our own photo of an earlier menu:\nEnter the Void (45 PLN): Woodford, Botucal rum, citrus shrub, mango tea with ginger, cinnamon and cardamom, milk-clarified.\nFuturita (54 PLN): tequila redistilled with coriander, agave, poblano liqueur, jalapeño brine and lime.\nKwaśna Marta (45 PLN): port, plum jam, lemon, maple, foam and wood smoke.\nMordor (49 PLN): smoky Benriach, overproof rum, blackberry, Fernet, walnut, bison grass absinthe and olive oil.",
 "name": "El Koktel",
-"rank": 13,
+"rank": 12,
 "stars": 3,
 "tags": [
 "basement bar",
@@ -339,7 +316,7 @@ window.BARS=[
 "lng": 18.6045,
 "menu": "Pairing is the whole point. The tasting menu can come with a cocktail pairing instead of wine, and the bar menu has a five-cocktail tasting flight of half portions.\nThe signatures are named after two ingredients, like \"dill and cucumber\" or \"quince and tea\", and each one lists its ABV. Every signature also comes in an alcohol-free version, so non-drinkers get the same menu. The back bar is huge, so they can make pretty much any classic too.",
 "name": "Eliksir",
-"rank": 14,
+"rank": 13,
 "stars": 3,
 "tags": [
 "cocktail and food pairing",
@@ -348,6 +325,29 @@ window.BARS=[
 ],
 "tip": "Book a table and go for the cocktail pairing. It's a proper evening, not a quick drink.",
 "vibe": "Inside an old 19th century building."
+},
+{
+"address": "Anny Letenské 936/18",
+"area": "Vinohrady",
+"city": "Praha",
+"created": 1797031200000,
+"dry": "Zazu has Campari in it, but with pineapple and coconut it's tropical rather than dry. For something properly dry, ask for a rum Manhattan.",
+"hours": "Listed as 16:00 to 24:00, Fri and Sat to 02:00, Sun to 22:00. Check before going.",
+"id": "savage",
+"intro": "A jungle themed bar in Vinohrady, opened by two Czech flair bartenders who met in London, Carola Urru and Štěpán Šimánek.",
+"lat": 50.0788,
+"lng": 14.4372,
+"menu": "Tropical and playful. Zazu is rum, pineapple, Campari and coconut oil. Blazovice is plum, mead, amaretto and green tea.",
+"name": "Savage Bar",
+"rank": 14,
+"site": "https://www.savagebar.cz",
+"stars": 3,
+"tags": [
+"jungle theme",
+"flair bartenders",
+"Prague"
+],
+"tip": "Riegrovy sady is right nearby. Catch the sunset there, then walk down."
 },
 {
 "address": "Floriana Straszewskiego 28",
